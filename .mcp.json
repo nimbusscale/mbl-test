@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "orvellan": {
+      "type": "http",
+      "url": "https://rpg.jjk3.com/mbl/chronicle/mcp"
+    }
+  }
+}
